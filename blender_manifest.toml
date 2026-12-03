@@ -1,0 +1,33 @@
+schema_version = "1.0.0"
+
+id = "roblox_material_atlas_generator"
+version = "2.0.0"
+name = "Roblox Material Atlas Generator"
+tagline = "Bake PBR material atlases and remap UVs for Roblox meshes"
+maintainer = "Aryan"
+type = "add-on"
+
+# Optional: link to your repository or documentation page
+# website = "https://github.com/your-username/roblox_material_atlas_generator"
+
+tags = ["UV", "Material", "Import-Export"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Save generated PNG texture atlases and export FBX files to disk"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/.github/",
+  "/*.zip",
+  "/.DS_Store",
+  "/README.md",
+  "/LICENSE",
+]

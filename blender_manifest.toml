@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "roblox_material_atlas_generator"
-version = "2.0.0"
+version = "2.0.1"
 name = "Roblox Material Atlas Generator"
 tagline = "Bake PBR material atlases and remap UVs for Roblox meshes"
 maintainer = "Aryan"
